@@ -1,0 +1,17 @@
+# Environment variables
+.env
+
+# Output directory (generated content)
+outputs/
+
+# Input directory (ignore user inputs, but keep structure)
+inputs/*
+!inputs/.keep
+
+# Python cache
+__pycache__/
+*.pyc
+
+# System files
+.DS_Store
+Thumbs.db
